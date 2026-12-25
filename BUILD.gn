@@ -86,6 +86,7 @@ action("cupsfilters_action") {
 }
 
 ohos_shared_library("cupsfilters") {
+  branch_protector_ret = "pac_ret"
   sources = [
     "$CUPS_FILTERS_CODE_DIR/cupsfilters/attr.c",
     "$CUPS_FILTERS_CODE_DIR/cupsfilters/check.c",
@@ -134,6 +135,7 @@ ohos_shared_library("cupsfilters") {
 }
 
 ohos_executable("imagetoraster") {
+  branch_protector_ret = "pac_ret"
   sources = [
     "$CUPS_FILTERS_CODE_DIR/filter/common.c",
     "$CUPS_FILTERS_CODE_DIR/filter/imagetoraster.c",
@@ -152,6 +154,7 @@ ohos_executable("imagetoraster") {
 }
 
 ohos_executable("imagetopdf") {
+  branch_protector_ret = "pac_ret"
   sources = [
     "$CUPS_FILTERS_CODE_DIR/filter/common.c",
     "$CUPS_FILTERS_CODE_DIR/filter/imagetopdf.c",
